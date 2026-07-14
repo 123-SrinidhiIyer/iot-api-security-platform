@@ -1,0 +1,63 @@
+devices:
+
+  device1:
+    api_key: KEY123
+    fingerprint:
+      chip_id: "ESP32_001"
+      firmware_version: "1.0.0"
+    limits:
+      temperature: {min: 20, max: 40}
+      humidity: {min: 20, max: 90}
+      gas: {min: 0, max: 400}
+      pressure: {min: 950, max: 1050}
+      battery: {min: 3.0, max: 4.2}
+
+  bot_device_0:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_1:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_2:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_3:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_4:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_5:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_6:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_7:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_8:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
+
+  bot_device_9:
+    api_key: KEY123
+    limits:
+      temperature: {min: 20, max: 40}
